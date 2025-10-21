@@ -1,0 +1,33 @@
+	//zad2
+	// int number;
+	//int digit;
+	//int reverse = 0;
+	//std::cin >> number;
+	////123
+	//while (number > 0) {
+	//	digit = number % 10;
+	//	
+	//	reverse += digit;
+	//	reverse *= 10;
+	//		//30
+	//	number /= 10;
+	//	
+	//}
+
+	//reverse /= 10;
+	//reverse += 1;
+	//std::cout << reverse << endl;
+
+
+
+
+
+
+//zad1
+// int num = 8;
+//int sum = 0;
+//while (num != 0) {
+//    std::cin >> num;
+//    sum += num;
+//}
+//std::cout << sum;
